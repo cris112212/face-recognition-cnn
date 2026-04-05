@@ -1,0 +1,39 @@
+# Model weights
+*.h5
+*.keras
+*.pb
+saved_model/
+
+# Data
+*.jpg
+*.jpeg
+*.png
+*.bmp
+lfw_home/
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
